@@ -1,0 +1,19 @@
+{
+  "$schema": "https://nitro.margelo.com/nitro.schema.json",
+  "cxxNamespace": [
+    "ocr"
+  ],
+  "ios": {
+    "iosModuleName": "NitroOcr"
+  },
+  "android": {
+    "androidNamespace": [
+      "ocr"
+    ],
+    "androidCxxLibName": "NitroOcr"
+  },
+  "autolinking": {},
+  "ignorePaths": [
+    "**/node_modules"
+  ]
+}
