@@ -4,7 +4,7 @@ import Vision;
 
 
 class HybridOCR : HybridOCRSpec {
-  func requestTextRecognition(cgImage: CGImage) async throws -> [String] {
+  func requestTextRecognition(cgImage: CGImage) async throws -> String {
     return try await withCheckedThrowingContinuation { continuation in
       let requestHandler = VNImageRequestHandler(cgImage: cgImage)
       let request = VNRecognizeTextRequest() { (request, error) in
@@ -18,7 +18,7 @@ class HybridOCR : HybridOCRSpec {
             return observation.topCandidates(1).first?.string
         }
         
-        continuation.resume(returning: recognizedStrings)
+        continuation.resume(returning: recognizedStrings.joined(separator: " "))
       }
       
       do {
@@ -40,9 +40,9 @@ class HybridOCR : HybridOCRSpec {
   
     
     return Promise.async {
-      let texts = try await self.requestTextRecognition(cgImage: cgImage)
+      let text = try await self.requestTextRecognition(cgImage: cgImage)
       
-      return texts.joined(separator: " ")
+      return text
     }
   }
 }

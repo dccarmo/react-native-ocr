@@ -2,7 +2,6 @@ package com.margelo.nitro.ocr
 
 import android.graphics.BitmapFactory
 import com.margelo.nitro.core.Promise
-import com.margelo.nitro.ocr.HybridOCRSpec
 import com.google.mlkit.vision.text.latin.TextRecognizerOptions
 import com.google.mlkit.vision.text.TextRecognition
 import com.google.mlkit.vision.common.InputImage
