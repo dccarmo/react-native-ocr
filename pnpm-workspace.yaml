@@ -1,5 +1,12 @@
 packages:
-  - packages/*
-  - apps/*
+  - package
+  - example
 
 nodeLinker: hoisted
+
+catalog:
+  react: 19.1.0
+  react-native: 0.81.1
+  react-native-nitro-modules: ^0.29.3
+  "@types/react": ~19.1.12
+  typescript: ~5.9.2

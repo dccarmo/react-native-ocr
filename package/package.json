@@ -1,5 +1,5 @@
 {
-  "name": "react-native-ocr",
+  "name": "@dccarmo/react-native-ocr",
   "version": "0.0.1",
   "description": "react-native-ocr",
   "main": "lib/index",
@@ -56,16 +56,16 @@
   "devDependencies": {
     "@react-native/eslint-config": "0.81.1",
     "@types/jest": "^30.0.0",
-    "@types/react": "^19.1.12",
+    "@types/react": "catalog:",
     "eslint": "^9.35.0",
     "eslint-config-prettier": "^10.1.8",
     "eslint-plugin-prettier": "^5.2.1",
     "nitro-codegen": "*",
     "prettier": "^3.3.3",
-    "react": "19.1.1",
-    "react-native": "0.81.1",
-    "react-native-nitro-modules": "^0.29.3",
-    "typescript": "^5.9.2"
+    "react": "catalog:",
+    "react-native": "catalog:",
+    "react-native-nitro-modules": "catalog:",
+    "typescript": "catalog:"
   },
   "peerDependencies": {
     "react": "*",
