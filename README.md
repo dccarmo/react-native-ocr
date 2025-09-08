@@ -22,7 +22,7 @@ const result = await OCR.recognizeText(imagePath);
 console.log(result);
 ```
 
-See [example](https://github.com/dccarmo/react-native-ocr/example) for more details.
+See [example](https://github.com/dccarmo/react-native-ocr/tree/main/example) for more details.
 
 ## Future work
 
