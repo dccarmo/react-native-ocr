@@ -1,6 +1,6 @@
 {
   "name": "@dccarmo/react-native-ocr",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "A simple React Native OCR library that allows you to extract text from images.",
   "main": "lib/index",
   "module": "lib/index",
@@ -49,6 +49,7 @@
     "registry": "https://registry.npmjs.org/"
   },
   "repository": "https://github.com/dccarmo/react-native-ocr",
+  "homepage": "https://github.com/dccarmo/react-native-ocr",
   "devDependencies": {
     "@react-native/eslint-config": "0.81.1",
     "@types/jest": "^30.0.0",
